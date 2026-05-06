@@ -1,0 +1,1 @@
+# Malicious-QR-Code-Detection
